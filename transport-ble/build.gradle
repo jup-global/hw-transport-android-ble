@@ -5,8 +5,8 @@ plugins {
 //    id 'de.mannodermaus.android-junit5'
 }
 
-dependencyLocking {
-    lockAllConfigurations()
+configurations.matching { it.name == "releaseRuntimeClasspath" }.configureEach {
+    resolutionStrategy.activateDependencyLocking()
 }
 
 android {
