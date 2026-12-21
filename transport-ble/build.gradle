@@ -5,6 +5,10 @@ plugins {
 //    id 'de.mannodermaus.android-junit5'
 }
 
+dependencyLocking {
+    lockAllConfigurations()
+}
+
 android {
     namespace = "com.ledger.live.ble"
     compileSdk 35
