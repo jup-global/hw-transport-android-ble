@@ -5,6 +5,10 @@ plugins {
 //    id 'de.mannodermaus.android-junit5'
 }
 
+configurations.matching { it.name == "releaseRuntimeClasspath" }.configureEach {
+    resolutionStrategy.activateDependencyLocking()
+}
+
 android {
     namespace = "com.ledger.live.ble"
     compileSdk 35
